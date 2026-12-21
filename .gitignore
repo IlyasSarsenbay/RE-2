@@ -1,0 +1,16 @@
+# Временные папки и кэш Unreal Engine
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+
+# Файлы Visual Studio и IDE
+.vs/
+*.sln
+*.vcxproj*
+*.VC.db
+*.opensdf
+*.sdf
+*.suo
+*.user
